@@ -31,6 +31,57 @@ Computer Science graduate (Fayoum University, 2024) working toward my first **Da
 
 ---
 
+## Real-Data Analysis Projects (2026)
+
+Six end-to-end analyses on public datasets: documented cleaning rules, a tangible output (Excel dashboard or a static HTML dashboard), an executed notebook, and a README that states the question, the numbers and the decision. Every figure below is computed by the code in each repository.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Abdel-Alim/egypt-food-prices">01 &middot; Egypt Food Prices 2021&ndash;2026</a></h3>
+      <p><b>pandas &middot; Excel (openpyxl/xlsxwriter) &middot; matplotlib</b></p>
+      <p>WFP/HDX monthly prices for 10 staple goods, 69 months. A fixed basket index went <b>100 &rarr; 285.1</b> (+185%). The EGP price of flour rose <b>2.6&times;</b> while its USD price rose <b>4.7%</b>, so the increase is the exchange rate, not the world market.</p>
+      <p><a href="https://github.com/Abdel-Alim/egypt-food-prices">Repository</a> &nbsp;|&nbsp; <a href="https://abdel-alim.github.io/egypt-food-prices/">Dashboard</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Abdel-Alim/retail-customer-analytics">02 &middot; Retail Customer Analytics</a></h3>
+      <p><b>pandas &middot; RFM &middot; cohorts &middot; HTML &amp; Excel dashboards</b></p>
+      <p>UCI Online Retail II, <b>1,067,371</b> raw rows &rarr; 1,003,358 after documented cleaning. Revenue <b>19.65M GBP</b>, 5,852 customers; the top 20% of customers hold <b>77.2%</b> of revenue and <b>1,353</b> customers produce 80% of it.</p>
+      <p><a href="https://github.com/Abdel-Alim/retail-customer-analytics">Repository</a> &nbsp;|&nbsp; <a href="https://abdel-alim.github.io/retail-customer-analytics/dashboard.html">Dashboard</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Abdel-Alim/cairo-air-quality">03 &middot; Cairo Air Quality</a></h3>
+      <p><b>Open-Meteo CAMS API &middot; WHO 2021 guidelines &middot; HTML dashboard</b></p>
+      <p><b>34,536</b> hourly readings over 1,439 days. Mean PM2.5 is <b>24.3 &micro;g/m&sup3;</b> = <b>4.9&times;</b> the WHO annual guideline, and <b>95%</b> of days exceeded the 24-hour guideline. October&ndash;January are the heaviest months.</p>
+      <p><a href="https://github.com/Abdel-Alim/cairo-air-quality">Repository</a> &nbsp;|&nbsp; <a href="https://abdel-alim.github.io/cairo-air-quality/dashboard.html">Dashboard</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Abdel-Alim/egypt-macro-indicators">04 &middot; Egypt Macro Indicators 1990&ndash;2025</a></h3>
+      <p><b>World Bank WDI &middot; Excel dashboard with native charts</b></p>
+      <p>Nine indicators in one yearly panel. Inflation <b>14.1%</b> in 2025 after a <b>33.9%</b> peak in 2023; unemployment 6.8% but youth unemployment 18.3%; correlation between inflation and EGP depreciation <b>0.68</b> over 35 years.</p>
+      <p><a href="https://github.com/Abdel-Alim/egypt-macro-indicators">Repository</a> &nbsp;|&nbsp; <a href="https://abdel-alim.github.io/egypt-macro-indicators/">Dashboard</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Abdel-Alim/egypt-energy-mix">05 &middot; Egypt Energy Mix 1990&ndash;2025</a></h3>
+      <p><b>OWID / Ember &middot; regional comparison &middot; HTML dashboard</b></p>
+      <p><b>245.7 TWh</b> generated in 2025 (+235% since 2000), <b>79.6%</b> from gas and <b>13.0%</b> from renewables. Egypt ranks <b>3rd of 7</b> regional peers on renewables share (Jordan 24.1%, Morocco 24.0%).</p>
+      <p><a href="https://github.com/Abdel-Alim/egypt-energy-mix">Repository</a> &nbsp;|&nbsp; <a href="https://abdel-alim.github.io/egypt-energy-mix/">Dashboard</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Abdel-Alim/egypt-climate-trends">06 &middot; Egypt Climate Trends 1991&ndash;2026</a></h3>
+      <p><b>Open-Meteo ERA5 &middot; 8 cities &middot; trend analysis</b></p>
+      <p>Daily records for eight governorates. Mean temperature rose <b>+2.1 &deg;C</b> at <b>+0.63 &deg;C per decade</b>; hot days (Tmax &ge; 40 &deg;C) went from <b>24 to 45</b> per year. Luxor warms fastest (+0.90 &deg;C/decade), Alexandria slowest (+0.41).</p>
+      <p><a href="https://github.com/Abdel-Alim/egypt-climate-trends">Repository</a> &nbsp;|&nbsp; <a href="https://abdel-alim.github.io/egypt-climate-trends/">Dashboard</a></p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Featured Projects
 
 <table>

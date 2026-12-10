@@ -41,7 +41,7 @@ Six end-to-end analyses on public datasets: documented cleaning rules, a tangibl
       <h3><a href="https://github.com/Abdel-Alim/egypt-food-prices">01 &middot; Egypt Food Prices 2021&ndash;2026</a></h3>
       <p><b>pandas &middot; Excel (openpyxl/xlsxwriter) &middot; matplotlib</b></p>
       <p>WFP/HDX monthly prices for 10 staple goods, 69 months. A fixed basket index went <b>100 &rarr; 285.1</b> (+185%). The EGP price of flour rose <b>2.6&times;</b> while its USD price rose <b>4.7%</b>, so the increase is the exchange rate, not the world market.</p>
-      <p><a href="https://github.com/Abdel-Alim/egypt-food-prices">Repository</a> &nbsp;|&nbsp; <a href="https://abdel-alim.github.io/egypt-food-prices/">Dashboard</a></p>
+      <p><a href="https://github.com/Abdel-Alim/egypt-food-prices">Repository</a> &nbsp;|&nbsp; <a href="https://github.com/Abdel-Alim/egypt-food-prices/blob/main/dashboard.xlsx">Excel dashboard</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Abdel-Alim/retail-customer-analytics">02 &middot; Retail Customer Analytics</a></h3>
@@ -61,7 +61,7 @@ Six end-to-end analyses on public datasets: documented cleaning rules, a tangibl
       <h3><a href="https://github.com/Abdel-Alim/egypt-macro-indicators">04 &middot; Egypt Macro Indicators 1990&ndash;2025</a></h3>
       <p><b>World Bank WDI &middot; Excel dashboard with native charts</b></p>
       <p>Nine indicators in one yearly panel. Inflation <b>14.1%</b> in 2025 after a <b>33.9%</b> peak in 2023; unemployment 6.8% but youth unemployment 18.3%; correlation between inflation and EGP depreciation <b>0.68</b> over 35 years.</p>
-      <p><a href="https://github.com/Abdel-Alim/egypt-macro-indicators">Repository</a> &nbsp;|&nbsp; <a href="https://abdel-alim.github.io/egypt-macro-indicators/">Dashboard</a></p>
+      <p><a href="https://github.com/Abdel-Alim/egypt-macro-indicators">Repository</a> &nbsp;|&nbsp; <a href="https://github.com/Abdel-Alim/egypt-macro-indicators/blob/main/dashboard.xlsx">Excel dashboard</a></p>
     </td>
   </tr>
   <tr>
